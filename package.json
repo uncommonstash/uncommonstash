@@ -82,7 +82,7 @@
     "jest": "^30.5.2",
     "jest-canvas-mock": "^2.5.2",
     "jest-environment-jsdom": "^30.5.2",
-    "js-yaml": "^5.5.0",
+    "js-yaml": "^5.5.1",
     "marked": "^18.4.0",
     "tailwind-merge": "^3.7.1",
     "tailwindcss": "^4",
