@@ -69,8 +69,8 @@ importers:
         specifier: ^5.10.7
         version: 5.10.7
       cronstrue:
-        specifier: ^3.60.0
-        version: 3.60.0
+        specifier: ^3.69.0
+        version: 3.69.0
       date-fns:
         specifier: ^4.1.0
         version: 4.4.0
@@ -2097,8 +2097,8 @@ packages:
     resolution: {integrity: sha512-ST6Y7vq40qyah/5sGTKpj2DpABiRL9khy8xC+amICUXbwAWXzzzWs11wxyV/hG+SVQHMLyUKRxBZpqElsJo8+Q==}
     engines: {node: '>=18'}
 
-  cronstrue@3.60.0:
-    resolution: {integrity: sha512-sdpSkkeSdDgJHCUecnA8Y88cr2TX0fVjx57A0Gqh8p0ZdPqpfPm4P+Xo7tzobEvvCgZY55+ewMR/QPEZqOfoJw==}
+  cronstrue@3.69.0:
+    resolution: {integrity: sha512-zn3jLjOzRZFiFRJTZpHqAoipzFDHo5VzvU3bUnfuh5DeKGk6LHzjYwyAoIz42FC4X/vi7C/26UDRrg1k588Xcg==}
     hasBin: true
 
   cross-spawn@7.0.6:
@@ -5378,7 +5378,7 @@ snapshots:
     dependencies:
       luxon: 3.7.2
 
-  cronstrue@3.60.0: {}
+  cronstrue@3.69.0: {}
 
   cross-spawn@7.0.6:
     dependencies:
