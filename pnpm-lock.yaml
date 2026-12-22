@@ -193,8 +193,8 @@ importers:
         specifier: ^4
         version: 4.3.5
       tar:
-        specifier: 8.1.9
-        version: 8.1.9
+        specifier: 8.1.10
+        version: 8.1.10
       typescript:
         specifier: ^7
         version: 7.0.2
@@ -3430,8 +3430,8 @@ packages:
     resolution: {integrity: sha512-uxc/zpqFg6x7C8vOE7lh6Lbda8eEL9zmVm/PLeTPBRhh1xCgdWaQ+J1CUieGpIfm2HdtsUpRv+HshiasBMcc6A==}
     engines: {node: '>=6'}
 
-  tar@8.1.9:
-    resolution: {integrity: sha512-Plyss5boVYRxjz6MJKWsEvXdCsIHqIheY/E/ZqbNIbsPhh0IBIvfumnSHzjeZT3tNV3k5+37+YR5sGoFi9ZIBg==}
+  tar@8.1.10:
+    resolution: {integrity: sha512-2IlAw0dLp0+kNuJYBrd8mqvIWu7TBJUY3+C0iJW2FvjIKGlzxwVVGN37xrdjvMzCmwxBgDSSYUjJa5LvAvw5Cg==}
     engines: {node: '>=22'}
 
   terser@5.16.9:
@@ -6884,7 +6884,7 @@ snapshots:
 
   tapable@2.3.3: {}
 
-  tar@8.1.9: {}
+  tar@8.1.10: {}
 
   terser@5.16.9:
     dependencies:
