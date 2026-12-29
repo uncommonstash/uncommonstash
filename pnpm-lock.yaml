@@ -66,8 +66,8 @@ importers:
         specifier: ^0.7.1
         version: 0.7.1
       cron-parser:
-        specifier: ^5.11.0
-        version: 5.11.0
+        specifier: ^5.12.0
+        version: 5.12.0
       cronstrue:
         specifier: ^3.71.0
         version: 3.71.0
@@ -2292,8 +2292,8 @@ packages:
   core-util-is@1.0.3:
     resolution: {integrity: sha512-ZQBvi1DcpJ4GDqanjucZ2Hj3wEO5pZDS89BWbkcrvdxksJorwUDDZamX9ldFkp9aw2lmBDLgkObEA4DWNJ9FYQ==}
 
-  cron-parser@5.11.0:
-    resolution: {integrity: sha512-xdyeE3iQWwgRPaS3DJfVD/ZJ5doAdR6xZ8nSXxwWhfupKAUJ32kJKSYGycYl7BWNWoZUXsXKnizs/GcR2DkHyA==}
+  cron-parser@5.12.0:
+    resolution: {integrity: sha512-yDoIDkBWB+pzzd556dl91UxHK+nTZN5HU7a6IONqIP9Ai3YiOuP/FshROunHxE1ty3T4lbFY4Twewr2wANi4xQ==}
     engines: {node: '>=18'}
 
   cronstrue@3.71.0:
@@ -5763,7 +5763,7 @@ snapshots:
 
   core-util-is@1.0.3: {}
 
-  cron-parser@5.11.0:
+  cron-parser@5.12.0:
     dependencies:
       luxon: 3.7.2
 
