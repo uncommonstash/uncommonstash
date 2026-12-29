@@ -124,8 +124,8 @@ importers:
         specifier: 2.5.15
         version: 2.5.15
       '@ffmpeg/core-mt':
-        specifier: 0.12.10
-        version: 0.12.10
+        specifier: 0.13.0
+        version: 0.13.0
       '@playwright/test':
         specifier: ^1.66.1
         version: 1.66.1
@@ -496,9 +496,9 @@ packages:
   '@emnapi/wasi-threads@1.2.1':
     resolution: {integrity: sha512-uTII7OYF+/Mes/MrcIOYp5yOtSMLBWSIoLPpcgwipoiKbli6k322tcoFsxoIIxPDqW01SQGAgko4EzZi2BNv2w==}
 
-  '@ffmpeg/core-mt@0.12.10':
-    resolution: {integrity: sha512-atyRTOpa58bLCIgd6GXBZAXWyWD3AUoQyzxqjvGhp9MuSzdILtOTI62ffLswBsCnLq15lQ8IETHUpm1oe4V9FQ==}
-    engines: {node: '>=16.x'}
+  '@ffmpeg/core-mt@0.13.0':
+    resolution: {integrity: sha512-NOb/tXzr0fYVAwhXiFnlHgJqA0/2dCkqSDWaYD50hzGQtQZsO1YCBb3nCpluz2eoC4o8xKfAo2RzEB38OIFnYQ==}
+    engines: {node: '>=22'}
 
   '@ffmpeg/core@0.13.0':
     resolution: {integrity: sha512-X1UxYeEXkfL26KLzw6sRw/fOq42rtNDHGyue1sX8gOTGVe5QHTaEgvD7Tu/fgQdoCqONrVHLaV2DZeK8xGJdPQ==}
@@ -4109,7 +4109,7 @@ snapshots:
       tslib: 2.9.1
     optional: true
 
-  '@ffmpeg/core-mt@0.12.10': {}
+  '@ffmpeg/core-mt@0.13.0': {}
 
   '@ffmpeg/core@0.13.0': {}
 
