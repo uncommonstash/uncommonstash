@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "@ffmpeg/core": "^0.13.0",
-    "@ffmpeg/ffmpeg": "^0.12.15",
+    "@ffmpeg/ffmpeg": "^0.13.0",
     "@ffmpeg/util": "^0.13.0",
     "@imagemagick/magick-wasm": "^0.0.47",
     "@radix-ui/react-checkbox": "~1.4.6",
